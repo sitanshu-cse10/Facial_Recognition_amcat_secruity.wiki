@@ -1,6 +1,6 @@
 Welcome to the Facial_Recognition_amcat_secruity wiki!
 # Synopsis
-![gla university logo](./logo.png)
+![gla university logo](https://github.com/sitanshu-cse10/Facial_Recognition_amcat_secruity/blob/master/logo.png)
 
 # GLA University Mathura, 2019  
 
@@ -151,16 +151,16 @@ ___
 
 ##### REGISTER_PAGE
 
-![ register_page ](./Mockup/2_REGISTER.png)
+![ register_page ](https://github.com/sitanshu-cse10/Facial_Recognition_amcat_secruity/blob/master/Mockup/2_REGISTER.png)
       
 ##### LOGIN_PAGE
 
-![ login_page ](./Mockup/3_LOGIN.png)
+![ login_page ](https://github.com/sitanshu-cse10/Facial_Recognition_amcat_secruity/blob/master/Mockup/3_LOGIN.png)
       
 
 ##### SUCCESSFUL_PAGE
 
-![ successful_registeration/login_page ](./Mockup/4_Successful.png)
+![ successful_registeration/login_page ](https://github.com/sitanshu-cse10/Facial_Recognition_amcat_secruity/blob/master/Mockup/4_Successful.png)
       
 
 
