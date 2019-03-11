@@ -146,21 +146,21 @@ ___
 
 ##### MAIN_PAGE
 
-![ main_page ](https://github.com/sitanshu-cse10/Facial_Recognition_amcat_secruity/blob/master/Mockup/1_MAIN%20PAGE.png)
+![ main_page ](https://github.com/sitanshu-cse10/Facial_Recognition_amcat_secruity/blob/master/docs/Mockup/1_MAIN%20PAGE.png)
 
 
 ##### REGISTER_PAGE
 
-![ register_page ](https://github.com/sitanshu-cse10/Facial_Recognition_amcat_secruity/blob/master/Mockup/2_REGISTER.png)
+![ register_page ](https://github.com/sitanshu-cse10/Facial_Recognition_amcat_secruity/blob/master/docs/Mockup/2_REGISTER.png)
       
 ##### LOGIN_PAGE
 
-![ login_page ](https://github.com/sitanshu-cse10/Facial_Recognition_amcat_secruity/blob/master/Mockup/3_LOGIN.png)
+![ login_page ](https://github.com/sitanshu-cse10/Facial_Recognition_amcat_secruity/blob/master/docs/Mockup/3_LOGIN.png)
       
 
 ##### SUCCESSFUL_PAGE
 
-![ successful_registeration/login_page ](https://github.com/sitanshu-cse10/Facial_Recognition_amcat_secruity/blob/master/Mockup/4_Successful.png)
+![ successful_registeration/login_page ](https://github.com/sitanshu-cse10/Facial_Recognition_amcat_secruity/blob/master/docs/Mockup/4_Successful.png)
       
 
 
